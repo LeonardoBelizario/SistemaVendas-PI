@@ -22,3 +22,4 @@ O sistema tem como objetivo automatizar o gerenciamento de estoque, o cadastro d
 - **RF01 - Gerenciamento de Produtos:** Cadastro, listagem e atualização de estoque de produtos (nome, preço unitário e quantidade).
 - **RF02 - Gerenciamento de Clientes:** Cadastro e consulta de clientes (nome completo, CPF único e telefone).
 - **RF03 - Registro de Vendas (PDV):** Seleção de cliente e produto, cálculo automático do valor total da venda, validação de saldo disponível e baixa automática no estoque do banco de dados.
+Versão 1.0 testada e integrada ao MySQL.
